@@ -41,7 +41,7 @@ print("========================")
 print("Using if statement")
 
 
-#rangeOfValue = input("Enter range value: ")
+rangeOfValue = input("Enter range value: ")
 if rangeOfValue.isnumeric():
    rangeOfValue = int(rangeOfValue)
    for i in range(rangeOfValue + 1):
