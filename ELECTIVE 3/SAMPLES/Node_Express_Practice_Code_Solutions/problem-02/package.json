@@ -1,0 +1,11 @@
+{
+  "name": "native-http-student-directory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Native HTTP Student Directory",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}

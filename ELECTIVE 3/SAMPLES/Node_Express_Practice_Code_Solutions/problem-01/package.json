@@ -1,0 +1,11 @@
+{
+  "name": "node-system-report-practice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Command-Line System Report Generator",
+  "main": "system-report.js",
+  "scripts": {
+    "start": "node system-report.js"
+  },
+  "dependencies": {}
+}

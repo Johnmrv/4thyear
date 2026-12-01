@@ -1,0 +1,14 @@
+{
+  "name": "event-activity-logger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Event-Driven Activity Logger",
+  "main": "activity-logger.js",
+  "scripts": {
+    "start": "node activity-logger.js"
+  },
+  "dependencies": {
+    "uuid": "^9.0.1",
+    "chalk": "^4.1.2"
+  }
+}

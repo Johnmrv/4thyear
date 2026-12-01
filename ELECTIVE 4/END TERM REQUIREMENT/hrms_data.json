@@ -1,0 +1,26 @@
+{
+    "employees": [
+        {
+            "emp_id": "EMP-101",
+            "first_name": "Maria",
+            "middle_name": "Clara",
+            "last_name": "Santos",
+            "department": "IT Department",
+            "position": "Systems Analyst",
+            "daily_rate": 1200.0,
+            "status": "Active"
+        },
+        {
+            "emp_id": "EMP-102",
+            "first_name": "Carlos",
+            "middle_name": "Miguel",
+            "last_name": "Reyes",
+            "department": "Human Resources",
+            "position": "HR Officer",
+            "daily_rate": 950.0,
+            "status": "Active"
+        }
+    ],
+    "attendance": [],
+    "leaves": []
+}

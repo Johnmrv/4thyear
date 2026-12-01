@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "John seddgsegDoe",
+    "course": "BSIT",
+    "year": 2,
+    "email": "johsegesgn@example.com"
+  },
+  {
+    "id": "b9ffefd6-a6ec-4a80-8766-802aa5b45bc3",
+    "name": "John Doe",
+    "course": "BSIT",
+    "year": 2,
+    "email": "john@example.com"
+  },
+  {
+    "id": "e11fe2ca-6bfb-4800-acd3-3b00fe00a178",
+    "name": "john Robert",
+    "course": "BSIT",
+    "year": 2,
+    "email": "john@example.com"
+  },
+  {
+    "id": "d265629f-8c9a-46b6-bc30-96a5654d4f81",
+    "name": "john Roseesbrbrbert",
+    "course": "BSIT",
+    "year": 2,
+    "email": "john@example.com"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "books-router-controller-crud",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mountable Book Routes and Controllers (In-Memory CRUD)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

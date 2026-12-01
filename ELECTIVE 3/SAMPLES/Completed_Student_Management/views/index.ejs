@@ -1,0 +1,9 @@
+<%- include('partials/header', { title: title }) %>
+<section class="panel">
+    <h2>Welcome</h2>
+    <p>This application demonstrates Express routing, middleware, RESTful CRUD, JSON file storage, and EJS templates.</p>
+    <p><strong>Page generated:</strong> <%= requestTime %></p>
+    <p><a class="button-link" href="/students">View student records</a></p>
+    <p><a class="button-link secondary" href="/api/system">View system information (JSON)</a></p>
+</section>
+<%- include('partials/footer') %>

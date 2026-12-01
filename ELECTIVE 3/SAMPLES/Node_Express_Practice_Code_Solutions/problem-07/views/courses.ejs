@@ -1,0 +1,25 @@
+<%- include('partials/header', { title: title }) %>
+<main>
+    <h1><%= title %></h1>
+    <p>Welcome, <%= studentName %>!</p>
+
+    <% if (courses.length > 0) { %>
+        <ul>
+            <% courses.forEach((course) => { %>
+                <li>
+                    <strong><%= course.name %></strong>
+                    <% if (course.active) { %>
+                        <span>[Active]</span>
+                    <% } else { %>
+                        <span>[Inactive]</span>
+                    <% } %>
+                </li>
+            <% }); %>
+        </ul>
+    <% } else { %>
+        <p>No courses have been added yet.</p>
+    <% } %>
+
+    <p><a href="/courses/new">Add another course</a></p>
+</main>
+<%- include('partials/footer') %>

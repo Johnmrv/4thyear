@@ -1,0 +1,522 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R] /Count 9 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2627 >>
+stream
+0.13 0.24 0.39 rg 0 0 612 792 re f
+1 1 1 rg
+BT /F2 17 Tf 1 0 0 1 42.00 752.00 Tm (Student Records API) Tj ET
+BT /F1 9 Tf 1 0 0 1 42.00 733.00 Tm (Project walkthrough, run guide, practice activity, and answer key) Tj ET
+0.20 0.50 0.68 rg 42 721 528 2 re f
+0 0 0 rg
+BT /F2 12 Tf 1 0 0 1 42.00 699.00 Tm (What this project does) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 682.00 Tm (This is a small Express web application that uses Mongoose to store and retrieve student records in) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 669.00 Tm (a local MongoDB database. It is an API example, not a full student-management website.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 648.00 Tm (The request path) Tj ET
+0.94 0.96 0.98 rg 42 557.00 528 76.00 re f
+0 0 0 rg
+BT /F3 7.4 Tf 1 0 0 1 50.00 617.00 Tm (HTTP request) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 606.00 Tm (  -> Express app and middleware) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 595.00 Tm (  -> /students router) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 584.00 Tm (  -> controller function) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 573.00 Tm (  -> Student Mongoose model) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 562.00 Tm (  -> MongoDB database: sampleDB) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 545.00 Tm (A response travels back in the opposite direction. For example, GET /students asks the controller) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 532.00 Tm (to find every Student document, then sends the results as JSON.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 511.00 Tm (Main capabilities) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 494.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 494.00 Tm (Render a simple home page at GET / using EJS.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 479.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 479.00 Tm (List student records at GET /students.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 464.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 464.00 Tm (Look up one record at GET /students/:id using MongoDB _id.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 449.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 449.00 Tm (Create a hard-coded sample record at GET /students/create \(for learning only; a real API) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 436.00 Tm (should create data with POST\).) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 418.00 Tm (Stack) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 401.00 Tm (Node.js runs JavaScript on the server. Express handles HTTP, routes, and middleware. Mongoose) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 388.00 Tm (defines the schema and talks to MongoDB. EJS renders the home and error pages.) Tj ET
+0.75 0.80 0.85 rg 42 35 528 0.7 re f
+0 0 0 rg
+BT /F1 8 Tf 1 0 0 1 42.00 20.00 Tm (SampleMongoose study guide) Tj ET
+BT /F1 8 Tf 1 0 0 1 535.00 20.00 Tm (1) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3341 >>
+stream
+0.13 0.24 0.39 rg 0 0 612 792 re f
+1 1 1 rg
+BT /F2 17 Tf 1 0 0 1 42.00 752.00 Tm (Project map) Tj ET
+BT /F1 9 Tf 1 0 0 1 42.00 733.00 Tm (Where each part lives and how the pieces connect) Tj ET
+0.20 0.50 0.68 rg 42 721 528 2 re f
+0 0 0 rg
+BT /F2 9 Tf 1 0 0 1 46.00 702.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 702.00 Tm (app.js - creates/configures Express, middleware, view engine, database connection, route) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 689.00 Tm (mounts, and error handling; exports the app.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 674.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 674.00 Tm (bin/www - entry point used by npm start; creates the HTTP server and listens on the configured) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 661.00 Tm (port \(3000 by default\).) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 646.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 646.00 Tm (db/connection.js - connects Mongoose to mongodb://localhost:27017/sampleDB.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 631.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 631.00 Tm (models/students.js - Student schema and Mongoose model; defines field types and validation.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 616.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 616.00 Tm (routes/students.js - maps student URL patterns to controller functions.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 601.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 601.00 Tm (controllers/studentsController.js - performs database work and writes HTTP responses.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 586.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 586.00 Tm (routes/index.js and views/index.ejs - render the home page with EJS.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 571.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 571.00 Tm (routes/users.js - example placeholder route; it returns a short text response.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 556.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 556.00 Tm (views/error.ejs - displays an error message and status.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 541.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 541.00 Tm (public/ - static assets such as the stylesheet and images.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 526.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 526.00 Tm (package.json - dependency list and npm start script.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 508.00 Tm (Express setup in app.js) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 491.00 Tm (The app configures EJS as its view engine, logs requests with Morgan, parses JSON and URL-encoded) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 478.00 Tm (form bodies, parses cookies, and serves files from public/. It mounts the home, users, and students) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 465.00 Tm (routers. A not-found handler forwards unmatched URLs to the error handler.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 444.00 Tm (Why separate routes and controllers?) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 427.00 Tm (Routes answer: "Which function handles this URL and method?" Controllers answer: "What should) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 414.00 Tm (happen?" Models answer: "What data shape and database operation are used?" Keeping these roles) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 401.00 Tm (separate makes the flow easier to follow and test.) Tj ET
+0.75 0.80 0.85 rg 42 35 528 0.7 re f
+0 0 0 rg
+BT /F1 8 Tf 1 0 0 1 42.00 20.00 Tm (SampleMongoose study guide) Tj ET
+BT /F1 8 Tf 1 0 0 1 535.00 20.00 Tm (2) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 3025 >>
+stream
+0.13 0.24 0.39 rg 0 0 612 792 re f
+1 1 1 rg
+BT /F2 17 Tf 1 0 0 1 42.00 752.00 Tm (Student data model) Tj ET
+BT /F1 9 Tf 1 0 0 1 42.00 733.00 Tm (Schema rules and database behavior) Tj ET
+0.20 0.50 0.68 rg 42 721 528 2 re f
+0 0 0 rg
+BT /F2 12 Tf 1 0 0 1 42.00 699.00 Tm (The Student schema) Tj ET
+0.94 0.96 0.98 rg 42 597.00 528 87.00 re f
+0 0 0 rg
+BT /F3 7.4 Tf 1 0 0 1 50.00 668.00 Tm (studentNumber: String, required, unique) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 657.00 Tm (firstName: String, required) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 646.00 Tm (lastName: String, required) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 635.00 Tm (age: Number, minimum 15 \(optional\)) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 624.00 Tm (course: String, required) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 613.00 Tm (email: String, stored in lowercase \(optional\)) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 602.00 Tm (timestamps: true) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 582.00 Tm (What the rules mean) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 565.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 565.00 Tm (required: a document cannot be saved without that value.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 550.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 550.00 Tm (unique: MongoDB enforces a unique index for studentNumber; duplicate values fail to save.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 535.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 535.00 Tm (min: age values below 15 fail Mongoose validation. Since age is not required, it can be) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 522.00 Tm (omitted.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 507.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 507.00 Tm (lowercase: Mongoose converts email strings to lowercase when storing them.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 492.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 492.00 Tm (timestamps: Mongoose adds createdAt and updatedAt automatically.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 477.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 477.00 Tm (Mongoose normally maps model Student to the plural collection students; MongoDB creates it) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 464.00 Tm (when needed.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 446.00 Tm (Mongoose model operations used here) Tj ET
+0.94 0.96 0.98 rg 42 377.00 528 54.00 re f
+0 0 0 rg
+BT /F3 7.4 Tf 1 0 0 1 50.00 415.00 Tm (new Student\({...}\)  // build a document) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 404.00 Tm (student.save\(\)       // insert it and run validation) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 393.00 Tm (Student.find\(\)       // find all matching documents) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 382.00 Tm (Student.findById\(id\) // find by MongoDB _id) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 365.00 Tm (MongoDB adds an _id to each document. The route parameter :id is passed to findById. The schema) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 352.00 Tm (does not declare _id because MongoDB/Mongoose provides it automatically.) Tj ET
+0.75 0.80 0.85 rg 42 35 528 0.7 re f
+0 0 0 rg
+BT /F1 8 Tf 1 0 0 1 42.00 20.00 Tm (SampleMongoose study guide) Tj ET
+BT /F1 8 Tf 1 0 0 1 535.00 20.00 Tm (3) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 3014 >>
+stream
+0.13 0.24 0.39 rg 0 0 612 792 re f
+1 1 1 rg
+BT /F2 17 Tf 1 0 0 1 42.00 752.00 Tm (Routes and controller flow) Tj ET
+BT /F1 9 Tf 1 0 0 1 42.00 733.00 Tm (Read requests from URL to JSON response) Tj ET
+0.20 0.50 0.68 rg 42 721 528 2 re f
+0 0 0 rg
+BT /F2 12 Tf 1 0 0 1 42.00 699.00 Tm (Student endpoints) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 682.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 682.00 Tm (GET /students - calls getAllStudents; returns an array of student documents as JSON.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 667.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 667.00 Tm (GET /students/:id - calls getStudentById; returns one document, or 404 "Student not found") Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 654.00 Tm (when no matching document exists.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 639.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 639.00 Tm (GET /students/create - calls createStudent; saves a hard-coded sample student and returns a) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 626.00 Tm (success message.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 608.00 Tm (Controller pattern) Tj ET
+0.94 0.96 0.98 rg 42 506.00 528 87.00 re f
+0 0 0 rg
+BT /F3 7.4 Tf 1 0 0 1 50.00 577.00 Tm (try {) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 566.00 Tm (  const students = await Student.find\(\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 555.00 Tm (  res.json\(students\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 544.00 Tm (} catch \(err\) {) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 533.00 Tm (  console.log\(err.message\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 522.00 Tm (  res.status\(500\).send\(err.message\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 511.00 Tm (}) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 494.00 Tm (async allows the handler to use await for database work. The try/catch prevents a rejected database) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 481.00 Tm (operation from becoming an unhandled request error. res.json sends JSON; res.send sends text. The) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 468.00 Tm (404 is for a valid lookup with no matching document; caught errors currently return 500.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 447.00 Tm (Route matching order matters) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 430.00 Tm (Express checks routes from top to bottom. A broad route such as /:id can match the literal word) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 417.00 Tm (create. Therefore /create must be registered before /:id. This ordering has been corrected in) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 404.00 Tm (routes/students.js.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 383.00 Tm (HTTP design note) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 366.00 Tm (The sample uses GET for creation to keep the classroom example simple. GET should not change) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 353.00 Tm (database state in a real API. Prefer POST /students for creating a record, and validate) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 340.00 Tm (user-supplied request data.) Tj ET
+0.75 0.80 0.85 rg 42 35 528 0.7 re f
+0 0 0 rg
+BT /F1 8 Tf 1 0 0 1 42.00 20.00 Tm (SampleMongoose study guide) Tj ET
+BT /F1 8 Tf 1 0 0 1 535.00 20.00 Tm (4) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 3210 >>
+stream
+0.13 0.24 0.39 rg 0 0 612 792 re f
+1 1 1 rg
+BT /F2 17 Tf 1 0 0 1 42.00 752.00 Tm (Run the project) Tj ET
+BT /F1 9 Tf 1 0 0 1 42.00 733.00 Tm (Start MongoDB, start Express, and try the routes) Tj ET
+0.20 0.50 0.68 rg 42 721 528 2 re f
+0 0 0 rg
+BT /F2 12 Tf 1 0 0 1 42.00 699.00 Tm (Requirements) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 682.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 682.00 Tm (Node.js and npm installed.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 667.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 667.00 Tm (MongoDB running locally on the default port 27017. This project connects to) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 654.00 Tm (mongodb://localhost:27017/sampleDB.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 639.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 639.00 Tm (Dependencies installed in the project folder. If node_modules is missing, run npm install) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 626.00 Tm (once.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 608.00 Tm (Start from VS Code) Tj ET
+0.94 0.96 0.98 rg 42 528.00 528 65.00 re f
+0 0 0 rg
+BT /F3 7.4 Tf 1 0 0 1 50.00 577.00 Tm (1. Open the sampleMongoose folder in VS Code.) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 566.00 Tm (2. Open Terminal > New Terminal in that folder.) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 555.00 Tm (3. Run: npm install   \(only if dependencies are not installed\)) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 544.00 Tm (4. Run: npm start) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 533.00 Tm (5. Visit: http://localhost:3000) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 516.00 Tm (The npm start script runs node ./bin/www. bin/www is the one place that starts listening on port) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 503.00 Tm (3000. The app now exports the Express instance for bin/www to configure and serve.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 482.00 Tm (Try these requests) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 465.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 465.00 Tm (http://localhost:3000/ - EJS home page.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 450.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 450.00 Tm (http://localhost:3000/users - placeholder text response.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 435.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 435.00 Tm (http://localhost:3000/students - JSON array; initially it may be empty.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 420.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 420.00 Tm (http://localhost:3000/students/create - creates the hard-coded sample record. Call it once;) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 407.00 Tm (its studentNumber is unique, so repeating it causes a duplicate-key error.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 392.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 392.00 Tm (http://localhost:3000/students/<MongoDB _id> - fetch a saved student by its _id.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 374.00 Tm (How to get an _id) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 357.00 Tm (After creating the sample once, open GET /students and copy the _id value from a returned object.) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 344.00 Tm (Substitute it into /students/<id>. Do not use studentNumber as the :id value.) Tj ET
+0.75 0.80 0.85 rg 42 35 528 0.7 re f
+0 0 0 rg
+BT /F1 8 Tf 1 0 0 1 42.00 20.00 Tm (SampleMongoose study guide) Tj ET
+BT /F1 8 Tf 1 0 0 1 535.00 20.00 Tm (5) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 3583 >>
+stream
+0.13 0.24 0.39 rg 0 0 612 792 re f
+1 1 1 rg
+BT /F2 17 Tf 1 0 0 1 42.00 752.00 Tm (Important fixes and limitations) Tj ET
+BT /F1 9 Tf 1 0 0 1 42.00 733.00 Tm (Read these before troubleshooting) Tj ET
+0.20 0.50 0.68 rg 42 721 528 2 re f
+0 0 0 rg
+BT /F2 12 Tf 1 0 0 1 42.00 699.00 Tm (Startup issue fixed) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 682.00 Tm (Before the change, npm start failed with "app.set is not a function": app.js started listening but) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 669.00 Tm (did not export the Express app, while bin/www expected to import it. app.js now exports app and) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 656.00 Tm (leaves listening to bin/www. This follows the standard Express-generator layout and allows npm) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 643.00 Tm (start to work.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 622.00 Tm (Route order issue fixed) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 605.00 Tm (Before the change, /students/:id appeared before /students/create. Express treated create as an :id) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 592.00 Tm (and attempted a MongoDB lookup. The static /create route now comes first.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 571.00 Tm (Current sample behavior to remember) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 554.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 554.00 Tm (The create handler hard-codes studentNumber S12347. It can only be inserted once unless the) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 541.00 Tm (existing record is removed or the sample data is changed.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 526.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 526.00 Tm (GET /students/create writes to the database. Avoid repeatedly refreshing it; production APIs) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 513.00 Tm (should use POST.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 498.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 498.00 Tm (An invalidly formatted MongoDB _id can throw a CastError and currently becomes a 500. A valid) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 485.00 Tm (but nonexistent _id returns 404.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 470.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 470.00 Tm (The database connector logs connection errors but does not stop the server. If requests fail,) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 457.00 Tm (confirm MongoDB is running and the URL is correct.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 442.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 442.00 Tm (The create handler returns 500 for duplicate-key and validation errors instead of a more) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 429.00 Tm (specific status. This is adequate for a basic demo, not polished production handling.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 411.00 Tm (Common troubleshooting) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 394.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 394.00 Tm (ECONNREFUSED to localhost:27017 - start the MongoDB service.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 379.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 379.00 Tm (EADDRINUSE on port 3000 - another process is already listening there; stop that server or use) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 366.00 Tm (a different PORT.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 351.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 351.00 Tm (Duplicate key error - the sample student was already inserted; use GET /students to confirm.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 336.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 336.00 Tm (Cannot find module - from the project folder, run npm install.) Tj ET
+0.75 0.80 0.85 rg 42 35 528 0.7 re f
+0 0 0 rg
+BT /F1 8 Tf 1 0 0 1 42.00 20.00 Tm (SampleMongoose study guide) Tj ET
+BT /F1 8 Tf 1 0 0 1 535.00 20.00 Tm (6) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 3059 >>
+stream
+0.13 0.24 0.39 rg 0 0 612 792 re f
+1 1 1 rg
+BT /F2 17 Tf 1 0 0 1 42.00 752.00 Tm (Practice activity) Tj ET
+BT /F1 9 Tf 1 0 0 1 42.00 733.00 Tm (Build a small Books API using the same structure) Tj ET
+0.20 0.50 0.68 rg 42 721 528 2 re f
+0 0 0 rg
+BT /F1 9.2 Tf 1 0 0 1 42.00 702.00 Tm (Try this yourself before reading the answer key. Create one Book model, one controller, and one) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 689.00 Tm (router. Mount the router in app.js.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 668.00 Tm (Requirements) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 651.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 651.00 Tm (Book fields: title \(required String\), author \(required String\), year \(Number, minimum 1450\),) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 638.00 Tm (isbn \(required unique String\).) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 623.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 623.00 Tm (GET /books returns all books as JSON.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 608.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 608.00 Tm (GET /books/create inserts one sample book and returns a success message.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 593.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 593.00 Tm (GET /books/:id returns one book as JSON, or 404 "Book not found".) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 578.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 578.00 Tm (Handle database errors with try/catch and a 500 response, following the Students controller) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 565.00 Tm (pattern.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 550.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 550.00 Tm (Register /create before /:id so the static route is matched first.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 532.00 Tm (Files to add or edit) Tj ET
+0.94 0.96 0.98 rg 42 463.00 528 54.00 re f
+0 0 0 rg
+BT /F3 7.4 Tf 1 0 0 1 50.00 501.00 Tm (models/books.js) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 490.00 Tm (controllers/booksController.js) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 479.00 Tm (routes/books.js) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 468.00 Tm (app.js \(mount /books router\)) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 448.00 Tm (Hints) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 431.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 431.00 Tm (Use mongoose.Schema and mongoose.model\("Book", bookSchema\).) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 416.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 416.00 Tm (Use Book.find\(\) and Book.findById\(req.params.id\).) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 401.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 401.00 Tm (Use await book.save\(\) for the sample insert.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 386.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 386.00 Tm (Mount with app.use\("/books", booksRouter\).) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 371.00 Tm (After implementing, run npm start and test /books, /books/create once, /books, then /books/<_id>.) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 358.00 Tm (The answer key is on the next pages.) Tj ET
+0.75 0.80 0.85 rg 42 35 528 0.7 re f
+0 0 0 rg
+BT /F1 8 Tf 1 0 0 1 42.00 20.00 Tm (SampleMongoose study guide) Tj ET
+BT /F1 8 Tf 1 0 0 1 535.00 20.00 Tm (7) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 21 0 R >>
+endobj
+21 0 obj
+<< /Length 2674 >>
+stream
+0.13 0.24 0.39 rg 0 0 612 792 re f
+1 1 1 rg
+BT /F2 17 Tf 1 0 0 1 42.00 752.00 Tm (Answer key: model and routes) Tj ET
+BT /F1 9 Tf 1 0 0 1 42.00 733.00 Tm (One correct implementation for the Books activity) Tj ET
+0.20 0.50 0.68 rg 42 721 528 2 re f
+0 0 0 rg
+BT /F2 12 Tf 1 0 0 1 42.00 699.00 Tm (models/books.js) Tj ET
+0.94 0.96 0.98 rg 42 564.00 528 120.00 re f
+0 0 0 rg
+BT /F3 7.4 Tf 1 0 0 1 50.00 668.00 Tm (const mongoose = require\('mongoose'\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 657.00 Tm () Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 646.00 Tm (const bookSchema = new mongoose.Schema\({) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 635.00 Tm (  title: { type: String, required: true },) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 624.00 Tm (  author: { type: String, required: true },) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 613.00 Tm (  year: { type: Number, min: 1450 },) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 602.00 Tm (  isbn: { type: String, required: true, unique: true }) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 591.00 Tm (}, { timestamps: true }\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 580.00 Tm () Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 569.00 Tm (module.exports = mongoose.model\('Book', bookSchema\);) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 549.00 Tm (routes/books.js) Tj ET
+0.94 0.96 0.98 rg 42 425.00 528 109.00 re f
+0 0 0 rg
+BT /F3 7.4 Tf 1 0 0 1 50.00 518.00 Tm (const express = require\('express'\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 507.00 Tm (const router = express.Router\(\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 496.00 Tm (const books = require\('../controllers/booksController'\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 485.00 Tm () Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 474.00 Tm (router.get\('/', books.getAllBooks\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 463.00 Tm (router.get\('/create', books.createBook\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 452.00 Tm (router.get\('/:id', books.getBookById\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 441.00 Tm () Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 430.00 Tm (module.exports = router;) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 410.00 Tm (Mount in app.js) Tj ET
+0.94 0.96 0.98 rg 42 363.00 528 32.00 re f
+0 0 0 rg
+BT /F3 7.4 Tf 1 0 0 1 50.00 379.00 Tm (const booksRouter = require\('./routes/books'\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 368.00 Tm (app.use\('/books', booksRouter\);) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 351.00 Tm (Place the require with the other router imports and the app.use with the other route mounts. The) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 338.00 Tm (more-specific /create path must remain above /:id.) Tj ET
+0.75 0.80 0.85 rg 42 35 528 0.7 re f
+0 0 0 rg
+BT /F1 8 Tf 1 0 0 1 42.00 20.00 Tm (SampleMongoose study guide) Tj ET
+BT /F1 8 Tf 1 0 0 1 535.00 20.00 Tm (8) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 23 0 R >>
+endobj
+23 0 obj
+<< /Length 4628 >>
+stream
+0.13 0.24 0.39 rg 0 0 612 792 re f
+1 1 1 rg
+BT /F2 17 Tf 1 0 0 1 42.00 752.00 Tm (Answer key: controller and checks) Tj ET
+BT /F1 9 Tf 1 0 0 1 42.00 733.00 Tm (Database actions, responses, and what to verify) Tj ET
+0.20 0.50 0.68 rg 42 721 528 2 re f
+0 0 0 rg
+BT /F2 12 Tf 1 0 0 1 42.00 699.00 Tm (controllers/booksController.js) Tj ET
+0.94 0.96 0.98 rg 42 344.00 528 340.00 re f
+0 0 0 rg
+BT /F3 7.4 Tf 1 0 0 1 50.00 668.00 Tm (const Book = require\('../models/books'\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 657.00 Tm () Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 646.00 Tm (module.exports.createBook = async \(req, res\) => {) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 635.00 Tm (  try {) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 624.00 Tm (    const book = new Book\({) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 613.00 Tm (      title: 'The Hobbit', author: 'J.R.R. Tolkien',) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 602.00 Tm (      year: 1937, isbn: '9780547928227') Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 591.00 Tm (    }\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 580.00 Tm (    await book.save\(\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 569.00 Tm (    res.send\('Book created successfully'\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 558.00 Tm (  } catch \(err\) {) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 547.00 Tm (    console.log\(err.message\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 536.00 Tm (    res.status\(500\).send\(err.message\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 525.00 Tm (  }) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 514.00 Tm (};) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 503.00 Tm () Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 492.00 Tm (module.exports.getAllBooks = async \(req, res\) => {) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 481.00 Tm (  try { res.json\(await Book.find\(\)\); }) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 470.00 Tm (  catch \(err\) { res.status\(500\).send\(err.message\); }) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 459.00 Tm (};) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 448.00 Tm () Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 437.00 Tm (module.exports.getBookById = async \(req, res\) => {) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 426.00 Tm (  try {) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 415.00 Tm (    const book = await Book.findById\(req.params.id\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 404.00 Tm (    if \(!book\) return res.status\(404\).send\('Book not found'\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 393.00 Tm (    res.json\(book\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 382.00 Tm (  } catch \(err\) {) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 371.00 Tm (    res.status\(500\).send\(err.message\);) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 360.00 Tm (  }) Tj ET
+BT /F3 7.4 Tf 1 0 0 1 50.00 349.00 Tm (};) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 329.00 Tm (Test checklist) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 312.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 312.00 Tm (GET /books returns [] before any book exists.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 297.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 297.00 Tm (GET /books/create returns "Book created successfully" the first time.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 282.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 282.00 Tm (GET /books then returns an array containing The Hobbit and an _id.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 267.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 267.00 Tm (GET /books/<that _id> returns the single book.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 252.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 252.00 Tm (GET /books/000000000000000000000000 returns 404 when no such book exists.) Tj ET
+BT /F2 9 Tf 1 0 0 1 46.00 237.00 Tm (-) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 237.00 Tm (Calling /books/create again returns an error because isbn is unique; this matches the fixed) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 58.00 224.00 Tm (sample-data approach.) Tj ET
+BT /F2 12 Tf 1 0 0 1 42.00 206.00 Tm (Quiz memory aid) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 189.00 Tm (Schema = data rules. Model = database interface. Router = URL/method mapping. Controller = request) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 176.00 Tm (work and response. Middleware = request processing before routes. _id = MongoDB document) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 163.00 Tm (identifier. Put static routes before parameter routes.) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 145.00 Tm (For a real API, use POST for create operations and validate incoming req.body instead of) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 132.00 Tm (hard-coding the sample. The exercise deliberately mirrors this project so you can practice the same) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 42.00 119.00 Tm (concepts.) Tj ET
+0.75 0.80 0.85 rg 42 35 528 0.7 re f
+0 0 0 rg
+BT /F1 8 Tf 1 0 0 1 42.00 20.00 Tm (SampleMongoose study guide) Tj ET
+BT /F1 8 Tf 1 0 0 1 535.00 20.00 Tm (9) Tj ET
+endstream
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000176 00000 n 
+0000000246 00000 n 
+0000000321 00000 n 
+0000000389 00000 n 
+0000000535 00000 n 
+0000003214 00000 n 
+0000003360 00000 n 
+0000006753 00000 n 
+0000006901 00000 n 
+0000009979 00000 n 
+0000010127 00000 n 
+0000013194 00000 n 
+0000013342 00000 n 
+0000016605 00000 n 
+0000016753 00000 n 
+0000020389 00000 n 
+0000020537 00000 n 
+0000023649 00000 n 
+0000023797 00000 n 
+0000026524 00000 n 
+0000026672 00000 n 
+trailer
+<< /Size 24 /Root 1 0 R >>
+startxref
+31353
+%%EOF

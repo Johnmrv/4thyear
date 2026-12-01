@@ -1,0 +1,37 @@
+### Welcome
+GET http://localhost:3000/
+
+### Get all students
+GET http://localhost:3000/api/students
+
+### Add a student
+POST http://localhost:3000/api/students
+Content-Type: application/json
+
+{
+    "name": "john Robert",
+    "course": "BSIT",
+    "year": 2,
+    "email": "john@example.com"
+}
+
+### Get one student
+# Replace STUDENT_ID with the actual ID
+GET http://localhost:3000/api/students/46a9b5bf-f1a3-4410-8e40-edee44b3a47c
+
+
+### Update a student
+# Replace STUDENT_ID with the actual ID
+PUT http://localhost:3000/api/students/STUDENT_ID
+Content-Type: application/json
+
+{
+    "name": "John Doe Updated",
+    "course": "BSIT",
+    "year": 3,
+    "email": "johnupdated@example.com"
+}
+
+### Delete a student
+# Replace STUDENT_ID with the actual ID
+DELETE http://localhost:3000/api/students/46a9b5bf-f1a3-4410-8e40-edee44b3a47c
